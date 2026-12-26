@@ -4,9 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Xinchen Zhou - Portfolio </title>
+    <title>Xinchen Zhou - Portfolio</title>
+    <meta name="description"
+        content="Xinchen Zhou, Data Engineer at ICPSR, University of Michigan. AWS, Kubernetes, Gen3 and research data infrastructure.">
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
@@ -17,9 +19,10 @@
             </div>
             <div class="header-container-right">
                 <a href="#about-section">About</a>
+                <a href="#experience-section">Experience</a>
+                <a href="#projects-section">Projects</a>
                 <a href="#skills-section">Skills</a>
-                <a href="#projects-section">Personal Projects</a>
-                <a href="#certificates-section">Cloud Certificates</a>
+                <a href="#certificates-section">Certifications</a>
             </div>
         </nav>
     </header>
@@ -29,15 +32,16 @@
         <div class="headshot">
             <img src="images/XinchenZhou.png" alt="headshot">
         </div>
-        <p>Hey! I'm Xinchen, currently working as a Research Data Engineer at ICPSR at the University of Michigan.
-            Previously I worked as a flight software V&V Test Engineer for NASA on the Artemis Lunar Gateway
-            Project.<br><br>
-            With a strong foundation in Engineering, I completed both my BEng and MSc degrees at McGill University and
-            the University of Michigan. I specialize in utilizing cloud-based technologies to design and implement
-            scalable, reliable, and secure data systems.<br><br>
-            Let’s connect if you’re interested in discussing data engineering, AWS best practices, or
-            strategies for scaling data solutions in the cloud!<br><br>
-            Outside of work, I enjoy building 3D wooden puzzles, lifting weights, playing Nintendo Games.
+        <p>I'm a Data Engineer at ICPSR at the University of Michigan, where I build cloud infrastructure for
+            research data: a political social media data lake on Gen3 and Kubernetes, secure virtual data enclaves on
+            AWS, and the API proxy that gives 100+ research groups access to the Meta Content Library.
+            Before that, I was a flight software V&amp;V Test Engineer on NASA's Artemis Lunar Gateway project.<br><br>
+            I hold a BEng and an MSE in Mechanical Engineering from McGill University and the University of Michigan,
+            and I'm an AWS Certified Solutions Architect &ndash; Professional and Advanced Networking &ndash; Specialty.
+            I like designing systems that are scalable, reliable and secure, and automating everything around them.<br><br>
+            Let's connect if you'd like to talk about data engineering, AWS best practices, Kubernetes, or scaling
+            research data platforms in the cloud!<br><br>
+            Outside of work, I enjoy building 3D wooden puzzles, lifting weights and playing Nintendo games.
         </p>
         <div class="social-media-links">
             <a href="https://www.instagram.com/xinchenz1997/" target="_blank">
@@ -58,22 +62,132 @@
         </div>
     </section>
 
-    <!-- Skills Section: -->
-    <section id="skills-section">
-        <h2>Skills</h2>
-        <div class="skills-container">
-            <i class="fa-brands fa-python" data-label="Python"></i>
-            <i class="fa-solid fa-database" data-label="SQL"></i>
-            <i class="fa-brands fa-docker" data-label="Docker"></i>
-            <i class="fa-brands fa-aws" data-label="AWS"></i>
-            <i class="fa-brands fa-git-alt" data-label="Git"></i>
-            <i class="fa-brands fa-jira" data-label="Jira"></i>
-            <i class="fa-brands fa-confluence" data-label="Confluence"></i>
+    <!-- Experience Section: -->
+    <section id="experience-section">
+        <h2>Experience</h2>
+        <div class="timeline">
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <p class="job-title">Data Engineer</p>
+                        <p class="job-company">ICPSR at the University of Michigan &middot; Ann Arbor, MI</p>
+                    </div>
+                    <p class="job-dates">09/2024 &ndash; Present</p>
+                </div>
+                <p class="job-project">SOMAR Political Data Lake &ndash; Kubernetes Deployment &amp; Platform Operations</p>
+                <ul>
+                    <li>Designed and deployed a political research data lake on AWS using Gen3, PostgreSQL and
+                        OpenSearch, integrating data from Truth Social, Bluesky, YouTube and Reddit.</li>
+                    <li>Deployed and configured containerized Gen3 microservices on Amazon EKS with Helm, managing
+                        resource allocation, application settings and backend service connectivity.</li>
+                    <li>Monitored Kubernetes workloads with kubectl and K9s, troubleshooting pod failures, database
+                        connectivity, persistent storage and memory constraints.</li>
+                    <li>Automated Python ETL pipelines on HPC infrastructure with Slurm and cron to ingest data into
+                        PostgreSQL, and configured Spark-based ETL jobs to index records in OpenSearch.</li>
+                </ul>
+                <p class="job-project">SOMAR Virtual Data Enclave &ndash; AWS Infrastructure Automation &amp; Network
+                    Security (Open Source)</p>
+                <ul>
+                    <li>Developed reusable CloudFormation templates and documentation so external institutions can
+                        replicate secure computing environments for restricted research data.</li>
+                    <li>Designed VPCs, private subnets, security groups, VPC endpoints and bastion hosts to isolate
+                        workloads and secure researcher access.</li>
+                    <li>Automated Linux and Windows image creation with EC2 Image Builder, and deployed a Docker-based
+                        Squid proxy to enforce domain-based outbound access controls.</li>
+                </ul>
+                <p class="job-project">Meta Content Library (MCL) API Proxy &ndash; Cloud Infrastructure, CI/CD &amp;
+                    Production Support</p>
+                <ul>
+                    <li>Maintained an AWS-hosted API proxy supporting 100+ research groups, using CloudWatch to monitor
+                        logs and investigate production errors.</li>
+                    <li>Automated provisioning with CloudFormation and led testing, deployment and validation through
+                        GitHub Actions CI/CD, delivering zero-downtime upgrades.</li>
+                    <li>Worked with U-M Advanced Research Computing and Meta's engineering teams to deploy and validate
+                        API client software across secure computing environments.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <p class="job-title">Lunar Gateway L2 Flight Software V&amp;V Test Engineer</p>
+                        <p class="job-company">NASA Contractor &middot; Houston, TX</p>
+                    </div>
+                    <p class="job-dates">10/2023 &ndash; 09/2024</p>
+                </div>
+                <ul>
+                    <li>Built a Core Flight Software (CFS) test framework integrating L2 V&amp;V test procedures with
+                        NASA testing facilities through mREST orchestration software.</li>
+                    <li>Developed Python and REST API automation for flight software verification: command execution,
+                        fault-injection simulation, network packet analysis and automated assertions.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <p class="job-title">Data Engineer Intern</p>
+                        <p class="job-company">Bombardier Aerospace &middot; Dorval, Quebec, Canada</p>
+                    </div>
+                    <p class="job-dates">01/2023 &ndash; 08/2023</p>
+                </div>
+                <ul>
+                    <li>Supported AWS cloud infrastructure, databases and ETL pipelines for multiple web and mobile
+                        applications.</li>
+                    <li>Built an Amazon QuickSight dashboard for cloud usage and cost analysis, identifying
+                        optimizations that contributed to over $200K in annual savings.</li>
+                </ul>
+            </div>
+        </div>
+
+        <h3 class="subheading">Education</h3>
+        <div class="education-container">
+            <div class="school">
+                <p class="job-title">University of Michigan</p>
+                <p class="job-company">MSE, Mechanical Engineering &middot; GPA 4.0/4.0</p>
+                <p class="job-dates">09/2021 &ndash; 08/2023</p>
+            </div>
+            <div class="school">
+                <p class="job-title">McGill University</p>
+                <p class="job-company">BEng, Mechanical Engineering &middot; GPA 3.75/4.0</p>
+                <p class="job-dates">09/2015 &ndash; 05/2021</p>
+            </div>
         </div>
     </section>
+
     <!-- Projects Section: -->
     <section id="projects-section">
-        <h2>Personal Projects</h2>
+        <h2>Projects</h2>
+        <h3 class="subheading">Work &amp; Open Source</h3>
+        <div class="projects-container">
+            <div class="project project-wide">
+                <img src="images/gen3-data-dictionary.png" alt="SOMAR Gen3 data dictionary graph view">
+                <p class="project-title">SOMAR Political Data Lake</p>
+                <p class="project-tech">Gen3, Amazon EKS, Helm, PostgreSQL (RDS), OpenSearch, Spark, Python</p>
+                <p class="project-description">A Gen3 data commons for political social media research. I designed a
+                    data dictionary that models Truth Social, Bluesky, YouTube, Reddit, Twitter and Stack Exchange
+                    as one graph, built the cleaning and upload pipelines, and run the Gen3 microservices on EKS,
+                    with Spark ETL indexing hundreds of thousands of posts and comments into OpenSearch for the
+                    exploration portal.</p>
+            </div>
+            <div class="project project-wide">
+                <a href="https://github.com/ICPSR/SOMAR-VDE-Templates" target="_blank">
+                    <img src="images/somar-vde-architecture.png" alt="SOMAR Virtual Data Enclave AWS architecture">
+                </a>
+                <p class="project-title">
+                    <a href="https://github.com/ICPSR/SOMAR-VDE-Templates" target="_blank">SOMAR Virtual Data Enclave
+                        Templates <i class="fa-brands fa-github"></i></a>
+                </p>
+                <p class="project-tech">AWS CloudFormation, VPC, Site-to-Site VPN, EC2, KMS, S3, Squid Proxy,
+                    PowerShell</p>
+                <p class="project-description">Open-source templates and guides for replicating ICPSR's SOMAR
+                    Virtual Data Enclave on AWS: a VPN-only bastion and compute node in private subnets, KMS-encrypted
+                    storage, S3 gateway endpoints for data in and out, VPC flow logs, and a Squid proxy that limits
+                    outbound traffic to an allowlist.</p>
+            </div>
+        </div>
+
+        <h3 class="subheading">Personal</h3>
         <div class="projects-container">
             <div class="project">
                 <a href="https://github.com/xinchenzhou1/ServerlessDynamoDBApp" target="_blank">
@@ -95,29 +209,68 @@
             </div>
         </div>
     </section>
+
+    <!-- Skills Section: -->
+    <section id="skills-section">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <i class="fa-brands fa-aws" data-label="AWS"></i>
+            <i class="fa-solid fa-dharmachakra" data-label="Kubernetes"></i>
+            <i class="fa-brands fa-docker" data-label="Docker"></i>
+            <i class="fa-brands fa-python" data-label="Python"></i>
+            <i class="fa-solid fa-database" data-label="SQL"></i>
+            <i class="fa-brands fa-linux" data-label="Linux"></i>
+            <i class="fa-brands fa-git-alt" data-label="Git"></i>
+            <i class="fa-brands fa-github" data-label="GitHub Actions"></i>
+        </div>
+        <div class="skill-groups">
+            <div class="skill-group">
+                <p class="skill-group-title">Cloud &amp; Infrastructure</p>
+                <div class="chips">
+                    <span>EC2</span><span>EKS</span><span>S3</span><span>Lambda</span><span>VPC</span><span>IAM</span>
+                    <span>API Gateway</span><span>CloudFormation</span><span>EC2 Image Builder</span>
+                    <span>CloudWatch</span><span>RDS</span><span>OpenSearch</span><span>Terraform</span>
+                    <span>Kubernetes</span><span>Helm</span><span>Docker</span><span>HPC</span><span>Slurm</span>
+                </div>
+            </div>
+            <div class="skill-group">
+                <p class="skill-group-title">Programming &amp; DevOps</p>
+                <div class="chips">
+                    <span>Python</span><span>Bash</span><span>SQL</span><span>Linux</span><span>Git</span>
+                    <span>GitHub Actions</span><span>CI/CD</span><span>REST APIs</span><span>Spark</span>
+                    <span>kubectl</span><span>K9s</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Certificates Section: -->
     <section id="certificates-section">
         <h2>Cloud Certifications</h2>
         <div class="certifications-container">
+            <div class="certification">
+                <a href="https://www.credly.com/badges/68288737-3653-40f4-8bbe-656c77fd690a" target="_blank">
+                    <img src="images/aws-sap.png" alt="AWS Certified Solutions Architect - Professional">
+                    <p>AWS Certified Solutions Architect - Professional</p>
+                </a>
+            </div>
+            <div class="certification">
+                <a href="https://www.credly.com/badges/c178df96-c608-4e87-bd83-4206fee261a3" target="_blank">
+                    <img src="images/aws-ans.png" alt="AWS Certified Advanced Networking - Specialty">
+                    <p>AWS Certified Advanced Networking - Specialty</p>
+                </a>
+            </div>
             <div class="certification">
                 <a href="https://www.credly.com/badges/2f288f3d-3402-48e7-993b-ccfc9984653d" target="_blank">
                     <img src="images/aws-saa.png" alt="AWS Certified Solutions Architect - Associate">
                     <p>AWS Certified Solutions Architect - Associate</p>
                 </a>
             </div>
-            <div class="certification">
-                <a href="https://www.credly.com/badges/68288737-3653-40f4-8bbe-656c77fd690a" target="_blank">
-                    <img src="images/aws-sap.png" alt="AWS Certified Developer - Associate">
-                    <p>AWS Certified Solutions Architect - Professional</p>
-                </a>
-            </div>
-            <div class="certification">
-                <a href="https://www.credly.com/badges/c178df96-c608-4e87-bd83-4206fee261a3" target="_blank">
-                    <img src="images/aws-ans.png" alt="AWS Certified SysOps Administrator - Associate">
-                    <p>AWS Certified Advanced Networking - Specialty</p>
-                </a>
-            </div>
         </div>
     </section>
+
+    <footer>
+        <p>&copy; 2026 Xinchen Zhou</p>
+    </footer>
 </body>
 </html>

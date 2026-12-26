@@ -234,3 +234,229 @@ section {
     color: #555; /* Gray text color */
     margin: 0; /* Remove default margin */
 }
+
+/* ===== Added: subheadings, experience, wide project cards, skill chips, footer ===== */
+.subheading {
+    font-size: 1.4rem;
+    color: #555;
+    margin: 0.5em 0 0;
+}
+
+/* Experience Section */
+#experience-section {
+    background-color: #ffffff;
+    padding: 2em 1em;
+    min-height: 40vh;
+}
+
+#experience-section h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5em;
+    color: #333;
+}
+
+.timeline {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    text-align: left;
+}
+
+.job {
+    border-left: 4px solid #0078d7;
+    background-color: #f9fbfd;
+    border-radius: 0 8px 8px 0;
+    padding: 1em 1.25em;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1em;
+    flex-wrap: wrap;
+}
+
+.job-title {
+    font-weight: bold;
+    font-size: 1.15rem;
+    color: #0078d7;
+}
+
+.job-company {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.job-dates {
+    color: #777;
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.job-project {
+    font-weight: 600;
+    color: #333;
+    margin-top: 0.9em;
+    font-size: 0.98rem;
+}
+
+.job ul {
+    margin: 0.4em 0 0 1.2em;
+    color: #444;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+.education-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5em;
+}
+
+.school {
+    background-color: #f9fbfd;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1em 1.5em;
+    min-width: 260px;
+}
+
+/* Wide project cards with screenshots */
+.project-wide {
+    max-width: 900px;
+    width: 100%;
+}
+
+.project-wide img {
+    width: 100%;
+    height: auto;
+    max-height: 460px;
+    object-fit: contain;
+    border: 1px solid #eee;
+    background-color: #fff;
+}
+
+.project-title a {
+    color: #0078d7;
+}
+
+.project-title a:hover {
+    color: #ff5733;
+}
+
+/* Skill chips */
+.skill-groups {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25em;
+    max-width: 900px;
+    width: 100%;
+    padding: 0 1em;
+}
+
+.skill-group-title {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.5em;
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5em;
+}
+
+.chips span {
+    background-color: #e6f0fa;
+    color: #0b5394;
+    border-radius: 999px;
+    padding: 0.3em 0.8em;
+    font-size: 0.9rem;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5em;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+/* Small screens */
+@media (max-width: 760px) {
+    nav {
+        padding: 0 1rem;
+        height: auto;
+        min-height: 5rem;
+        flex-direction: column;
+        justify-content: center;
+        gap: 0.25rem;
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
+    }
+
+    .header-container-left a {
+        font-size: 1.25rem;
+    }
+
+    .header-container-right a {
+        font-size: 0.95rem;
+        margin: 0 0.3rem;
+    }
+
+    html {
+        scroll-padding-top: 7rem;
+    }
+
+    section {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+
+/* Readability and responsive images */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #333;
+    overflow-x: hidden;
+}
+
+.headshot img {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+#about-section p {
+    max-width: 760px;
+    line-height: 1.6;
+    font-size: 1.05rem;
+}
+
+.project img {
+    max-width: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 760px) {
+    .header-container-right {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .project {
+        max-width: 100%;
+    }
+
+    .project img {
+        height: auto;
+    }
+}
