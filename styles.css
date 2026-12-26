@@ -577,3 +577,83 @@ body {
     max-width: 760px;
     margin: 0 auto;
 }
+
+/* ===== Experience: aligned two-column layout ===== */
+#experience-section .timeline {
+    max-width: 1000px;
+    gap: 2.5em;
+}
+
+#experience-section .timeline + .subheading {
+    margin-top: 1.5em;
+}
+
+.job {
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    column-gap: 2em;
+    align-items: start;
+}
+
+.job-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5em;
+    padding-top: 0.25em;
+}
+
+.job-meta .job-dates {
+    font-weight: 600;
+    color: #0b5394;
+    background-color: #e6f0fa;
+}
+
+.job-location {
+    font-size: 0.9rem;
+    color: #777;
+    padding-left: 0.8em;
+}
+
+.job-body {
+    min-width: 0;
+}
+
+.job-body .job-company {
+    font-size: 1rem;
+    margin-top: 0.15em;
+}
+
+.job-projects {
+    grid-template-columns: 1fr;
+    gap: 0.9em;
+}
+
+.job-project-card {
+    border-left: 3px solid #b7cde3;
+    border-radius: 0 8px 8px 0;
+}
+
+.job-compact {
+    padding-top: 1.1em;
+    padding-bottom: 1.1em;
+}
+
+@media (max-width: 760px) {
+    .job {
+        grid-template-columns: 1fr;
+        row-gap: 0.75em;
+        padding: 1.25em 1.1em;
+    }
+
+    .job-meta {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        padding-top: 0;
+    }
+
+    .job-location {
+        padding-left: 0;
+    }
+}
