@@ -66,91 +66,90 @@
     <section id="experience-section">
         <h2>Experience</h2>
         <div class="timeline">
-            <div class="job">
+
+            <article class="job">
                 <div class="job-header">
                     <div>
-                        <p class="job-title">Data Engineer</p>
+                        <h3 class="job-title">Data Engineer</h3>
                         <p class="job-company">ICPSR at the University of Michigan &middot; Ann Arbor, MI</p>
                     </div>
-                    <p class="job-dates">09/2024 &ndash; Present</p>
+                    <span class="job-dates">Sep 2024 &ndash; Present</span>
                 </div>
-                <p class="job-project">SOMAR Political Data Lake &ndash; Kubernetes Deployment &amp; Platform Operations</p>
-                <ul>
-                    <li>Designed and deployed a political research data lake on AWS using Gen3, PostgreSQL and
-                        OpenSearch, integrating data from Truth Social, Bluesky, YouTube and Reddit.</li>
-                    <li>Deployed and configured containerized Gen3 microservices on Amazon EKS with Helm, managing
-                        resource allocation, application settings and backend service connectivity.</li>
-                    <li>Monitored Kubernetes workloads with kubectl and K9s, troubleshooting pod failures, database
-                        connectivity, persistent storage and memory constraints.</li>
-                    <li>Automated Python ETL pipelines on HPC infrastructure with Slurm and cron to ingest data into
-                        PostgreSQL, and configured Spark-based ETL jobs to index records in OpenSearch.</li>
-                </ul>
-                <p class="job-project">SOMAR Virtual Data Enclave &ndash; AWS Infrastructure Automation &amp; Network
-                    Security (Open Source)</p>
-                <ul>
-                    <li>Developed reusable CloudFormation templates and documentation so external institutions can
-                        replicate secure computing environments for restricted research data.</li>
-                    <li>Designed VPCs, private subnets, security groups, VPC endpoints and bastion hosts to isolate
-                        workloads and secure researcher access.</li>
-                    <li>Automated Linux and Windows image creation with EC2 Image Builder, and deployed a Docker-based
-                        Squid proxy to enforce domain-based outbound access controls.</li>
-                </ul>
-                <p class="job-project">Meta Content Library (MCL) API Proxy &ndash; Cloud Infrastructure, CI/CD &amp;
-                    Production Support</p>
-                <ul>
-                    <li>Maintained an AWS-hosted API proxy supporting 100+ research groups, using CloudWatch to monitor
-                        logs and investigate production errors.</li>
-                    <li>Automated provisioning with CloudFormation and led testing, deployment and validation through
-                        GitHub Actions CI/CD, delivering zero-downtime upgrades.</li>
-                    <li>Worked with U-M Advanced Research Computing and Meta's engineering teams to deploy and validate
-                        API client software across secure computing environments.</li>
-                </ul>
-            </div>
+                <p class="job-summary">I build and run the cloud systems that researchers use to store, explore and
+                    safely access social media data. My work falls into three projects:</p>
 
-            <div class="job">
+                <div class="job-projects">
+                    <div class="job-project-card">
+                        <h4>SOMAR Political Data Lake</h4>
+                        <p>A searchable home for political social media data from Truth Social, Bluesky, YouTube
+                            and Reddit. I designed the data model, built the pipelines that clean and load the data,
+                            and keep the platform running on Kubernetes, fixing issues such as crashed services,
+                            storage limits and memory pressure.</p>
+                        <p class="job-tools"><strong>Tools:</strong> Gen3, Amazon EKS, Helm, PostgreSQL, OpenSearch,
+                            Spark, Python, Slurm</p>
+                    </div>
+                    <div class="job-project-card">
+                        <h4>SOMAR Virtual Data Enclave <span class="tag">Open source</span></h4>
+                        <p>A locked-down AWS workspace where researchers can analyze restricted data without it
+                            leaving the environment. I wrote reusable templates and guides so other institutions
+                            can set up the same thing, designed the private network around it, and added a proxy
+                            that only lets traffic out to approved sites.</p>
+                        <p class="job-tools"><strong>Tools:</strong> CloudFormation, VPC, EC2 Image Builder,
+                            Docker, Squid proxy</p>
+                    </div>
+                    <div class="job-project-card">
+                        <h4>Meta Content Library API Proxy</h4>
+                        <p>The service that gives 100+ research groups access to Meta's Content Library. I keep it
+                            healthy in production, automated its infrastructure and releases so upgrades happen
+                            with zero downtime, and worked with U-M research computing and Meta's engineers to
+                            roll it out to researchers.</p>
+                        <p class="job-tools"><strong>Tools:</strong> AWS, CloudFormation, GitHub Actions,
+                            CloudWatch</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="job">
                 <div class="job-header">
                     <div>
-                        <p class="job-title">Lunar Gateway L2 Flight Software V&amp;V Test Engineer</p>
+                        <h3 class="job-title">Flight Software V&amp;V Test Engineer, Lunar Gateway</h3>
                         <p class="job-company">NASA Contractor &middot; Houston, TX</p>
                     </div>
-                    <p class="job-dates">10/2023 &ndash; 09/2024</p>
+                    <span class="job-dates">Oct 2023 &ndash; Sep 2024</span>
                 </div>
-                <ul>
-                    <li>Built a Core Flight Software (CFS) test framework integrating L2 V&amp;V test procedures with
-                        NASA testing facilities through mREST orchestration software.</li>
-                    <li>Developed Python and REST API automation for flight software verification: command execution,
-                        fault-injection simulation, network packet analysis and automated assertions.</li>
-                </ul>
-            </div>
+                <p class="job-summary">Tested the flight software for the Lunar Gateway, the space station that will
+                    orbit the Moon for NASA's Artemis program. I built a test framework that connected our test
+                    procedures to NASA's test facilities, and wrote Python automation that sends commands,
+                    simulates faults and checks the results automatically.</p>
+                <p class="job-tools"><strong>Tools:</strong> Python, REST APIs, Core Flight Software (cFS), mREST</p>
+            </article>
 
-            <div class="job">
+            <article class="job">
                 <div class="job-header">
                     <div>
-                        <p class="job-title">Data Engineer Intern</p>
+                        <h3 class="job-title">Data Engineer Intern</h3>
                         <p class="job-company">Bombardier Aerospace &middot; Dorval, Quebec, Canada</p>
                     </div>
-                    <p class="job-dates">01/2023 &ndash; 08/2023</p>
+                    <span class="job-dates">Jan 2023 &ndash; Aug 2023</span>
                 </div>
-                <ul>
-                    <li>Supported AWS cloud infrastructure, databases and ETL pipelines for multiple web and mobile
-                        applications.</li>
-                    <li>Built an Amazon QuickSight dashboard for cloud usage and cost analysis, identifying
-                        optimizations that contributed to over $200K in annual savings.</li>
-                </ul>
-            </div>
+                <p class="job-summary">Supported the AWS infrastructure, databases and data pipelines behind several
+                    web and mobile apps. I also built a dashboard showing where cloud money was going, which led to
+                    changes that saved <strong>over $200K a year</strong>.</p>
+                <p class="job-tools"><strong>Tools:</strong> AWS, Amazon QuickSight, SQL, ETL pipelines</p>
+            </article>
         </div>
 
         <h3 class="subheading">Education</h3>
         <div class="education-container">
             <div class="school">
-                <p class="job-title">University of Michigan</p>
+                <p class="school-name">University of Michigan</p>
                 <p class="job-company">MSE, Mechanical Engineering &middot; GPA 4.0/4.0</p>
-                <p class="job-dates">09/2021 &ndash; 08/2023</p>
+                <p class="job-dates">2021 &ndash; 2023</p>
             </div>
             <div class="school">
-                <p class="job-title">McGill University</p>
+                <p class="school-name">McGill University</p>
                 <p class="job-company">BEng, Mechanical Engineering &middot; GPA 3.75/4.0</p>
-                <p class="job-dates">09/2015 &ndash; 05/2021</p>
+                <p class="job-dates">2015 &ndash; 2021</p>
             </div>
         </div>
     </section>
@@ -226,20 +225,13 @@
         <div class="skill-groups">
             <div class="skill-group">
                 <p class="skill-group-title">Cloud &amp; Infrastructure</p>
-                <div class="chips">
-                    <span>EC2</span><span>EKS</span><span>S3</span><span>Lambda</span><span>VPC</span><span>IAM</span>
-                    <span>API Gateway</span><span>CloudFormation</span><span>EC2 Image Builder</span>
-                    <span>CloudWatch</span><span>RDS</span><span>OpenSearch</span><span>Terraform</span>
-                    <span>Kubernetes</span><span>Helm</span><span>Docker</span><span>HPC</span><span>Slurm</span>
-                </div>
+                <p class="skill-list">AWS (EC2, EKS, S3, Lambda, VPC, IAM, API Gateway, CloudFormation, EC2 Image
+                    Builder, CloudWatch, RDS, OpenSearch), Terraform, Kubernetes, Helm, Docker, HPC, Slurm</p>
             </div>
             <div class="skill-group">
                 <p class="skill-group-title">Programming &amp; DevOps</p>
-                <div class="chips">
-                    <span>Python</span><span>Bash</span><span>SQL</span><span>Linux</span><span>Git</span>
-                    <span>GitHub Actions</span><span>CI/CD</span><span>REST APIs</span><span>Spark</span>
-                    <span>kubectl</span><span>K9s</span>
-                </div>
+                <p class="skill-list">Python, Bash, SQL, Linux, Git, GitHub Actions, CI/CD, REST APIs, Spark,
+                    kubectl, K9s</p>
             </div>
         </div>
     </section>
