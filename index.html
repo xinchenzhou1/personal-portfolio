@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Xinchen Zhou - Portfolio</title>
     <meta name="description"
-        content="Xinchen Zhou, Data Engineer at ICPSR, University of Michigan. AWS, Kubernetes, Gen3 and research data infrastructure.">
+        content="Xinchen Zhou, Data Engineer at ICPSR, University of Michigan. Data engineering, AWS cloud infrastructure, Kubernetes and research data platforms.">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
@@ -32,14 +32,16 @@
         <div class="headshot">
             <img src="images/XinchenZhou.png" alt="headshot">
         </div>
-        <p>I'm a Data Engineer at ICPSR at the University of Michigan, where I build cloud infrastructure for
-            research data: a political social media data lake on Gen3 and Kubernetes, secure virtual data enclaves on
-            AWS, and the API proxy that gives 100+ research groups access to the Meta Content Library.
-            Before that, I was a flight software V&amp;V Test Engineer on NASA's Artemis Lunar Gateway project.<br><br>
-            I hold a BEng and an MSE in Mechanical Engineering from McGill University and the University of Michigan,
-            and I'm an AWS Certified Solutions Architect &ndash; Professional and Advanced Networking &ndash; Specialty.
-            I like designing systems that are scalable, reliable and secure, and automating everything around them.<br><br>
-            Let's connect if you'd like to talk about data engineering, AWS best practices, Kubernetes, or scaling
+        <p>I'm a Data Engineer at the University of Michigan's Inter-university Consortium for Political and Social Research (ICPSR),
+            where I build cloud infrastructure and data platforms that support social science research.
+            My work spans large-scale social media data pipelines, a political research data lake on Gen3 and Kubernetes,
+            secure virtual data enclaves on AWS, and an API proxy enabling over 100 research groups to access the Meta Content Library.
+            Previously, I worked as a flight software V&amp;V Test Engineer on NASA's Artemis Lunar Gateway project.<br><br>
+            I earned a BEng in Mechanical Engineering from McGill University and an MSE in Mechanical Engineering from the University of Michigan,
+            and hold AWS Certified Solutions Architect &ndash; Professional and AWS Certified Advanced Networking &ndash; Specialty certifications.
+            I enjoy designing scalable, reliable and secure systems, automating infrastructure and data workflows,
+            and exploring new technologies that solve real-world engineering challenges.<br><br>
+            Let's connect if you'd like to talk about data engineering, cloud architecture, Kubernetes, or building
             research data platforms in the cloud!<br><br>
             Outside of work, I enjoy building 3D wooden puzzles, lifting weights and playing Nintendo games.
         </p>
@@ -75,34 +77,36 @@
                 <div class="job-body">
                     <h3 class="job-title">Data Engineer</h3>
                     <p class="job-company">ICPSR at the University of Michigan</p>
-                    <p class="job-summary">I build and run the cloud systems that researchers use to store, explore
-                        and safely access social media data. My work falls into three projects:</p>
+                    <p class="job-summary">I design, deploy and maintain cloud infrastructure and data platforms
+                        that enable researchers to collect, explore and securely access social media data.
+                        My main projects include:</p>
 
                     <div class="job-projects">
                         <div class="job-project-card">
                             <h4>SOMAR Political Data Lake</h4>
-                            <p>A searchable home for political social media data from Truth Social, Bluesky, YouTube
-                                and Reddit. I designed the data model, built the pipelines that clean and load the
-                                data, and keep the platform running on Kubernetes, fixing issues such as crashed
-                                services, storage limits and memory pressure.</p>
+                            <p>A Gen3-based data lake for political social media research. I deployed and maintained
+                                containerized Gen3 services on Amazon EKS using Helm, developed Python data
+                                collection and ETL pipelines on HPC using Slurm and cron, and configured Spark jobs to index data in
+                                OpenSearch. I also troubleshoot pod failures, database connectivity, storage and
+                                memory constraints to improve platform reliability.</p>
                             <p class="job-tools"><strong>Tools:</strong> Gen3, Amazon EKS, Helm, PostgreSQL,
                                 OpenSearch, Spark, Python, Slurm</p>
                         </div>
                         <div class="job-project-card">
                             <h4>SOMAR Virtual Data Enclave <span class="tag">Open source</span></h4>
-                            <p>A locked-down AWS workspace where researchers can analyze restricted data without it
-                                leaving the environment. I wrote reusable templates and guides so other institutions
-                                can set up the same thing, designed the private network around it, and added a proxy
-                                that only lets traffic out to approved sites.</p>
+                            <p>A secure AWS environment for researchers to analyze restricted data. I developed
+                                reusable CloudFormation templates and deployment guides, designed private networking
+                                and secure access, automated Linux and Windows machine image creation, and
+                                deployed a Squid proxy to restrict outbound traffic to approved domains.</p>
                             <p class="job-tools"><strong>Tools:</strong> CloudFormation, VPC, EC2 Image Builder,
                                 Docker, Squid proxy</p>
                         </div>
                         <div class="job-project-card">
                             <h4>Meta Content Library API Proxy</h4>
-                            <p>The service that gives 100+ research groups access to Meta's Content Library. I keep
-                                it healthy in production, automated its infrastructure and releases so upgrades
-                                happen with zero downtime, and worked with U-M research computing and Meta's
-                                engineers to roll it out to researchers.</p>
+                            <p>An AWS-hosted proxy service that supports 100+ research groups using Meta's Content
+                                Library. I automate infrastructure and releases with CloudFormation and GitHub Actions,
+                                deliver zero-downtime API upgrades, monitor production with CloudWatch, and collaborate
+                                with U-M Advanced Research Computing and Meta's engineers to support researchers.</p>
                             <p class="job-tools"><strong>Tools:</strong> AWS, CloudFormation, GitHub Actions,
                                 CloudWatch</p>
                         </div>
@@ -119,9 +123,9 @@
                     <h3 class="job-title">Flight Software V&amp;V Test Engineer, Lunar Gateway</h3>
                     <p class="job-company">NASA Contractor</p>
                     <p class="job-summary">Tested the flight software for the Lunar Gateway, the space station that
-                        will orbit the Moon for NASA's Artemis program. I built a test framework that connected our
-                        test procedures to NASA's test facilities, and wrote Python automation that sends commands,
-                        simulates faults and checks the results automatically.</p>
+                        will orbit the Moon for NASA's Artemis program. I built a Core Flight Software (cFS) test framework to connect L2 verification
+                        and validation procedures with NASA's test facilities, and developed Python and REST API automation
+                        for command execution, fault injection, network packet analysis and automated test assertions.</p>
                     <p class="job-tools"><strong>Tools:</strong> Python, REST APIs, Core Flight Software (cFS),
                         mREST</p>
                 </div>
@@ -136,8 +140,8 @@
                     <h3 class="job-title">Data Engineer Intern</h3>
                     <p class="job-company">Bombardier Aerospace</p>
                     <p class="job-summary">Supported the AWS infrastructure, databases and data pipelines behind
-                        several web and mobile apps. I also built a dashboard showing where cloud money was going,
-                        which led to changes that saved <strong>over $200K a year</strong>.</p>
+                        several web and mobile apps. I also built an Amazon QuickSight dashboard for cloud usage and cost analysis,
+                        identifying optimization opportunities that contributed to <strong>over $200K in annual savings</strong>.</p>
                     <p class="job-tools"><strong>Tools:</strong> AWS, Amazon QuickSight, SQL, ETL pipelines</p>
                 </div>
             </article>
@@ -176,12 +180,13 @@
             <div class="project project-wide">
                 <img src="images/gen3-data-dictionary.png" alt="SOMAR Gen3 data dictionary graph view">
                 <p class="project-title">SOMAR Political Data Lake</p>
-                <p class="project-tech">Gen3, Amazon EKS, Helm, PostgreSQL (RDS), OpenSearch, Spark, Python</p>
-                <p class="project-description">A Gen3 data commons for political social media research. I designed a
-                    data dictionary that models Truth Social, Bluesky, YouTube, Reddit, Twitter and Stack Exchange
-                    as one graph, built the cleaning and upload pipelines, and run the Gen3 microservices on EKS,
-                    with Spark ETL indexing hundreds of thousands of posts and comments into OpenSearch for the
-                    exploration portal.</p>
+                <p class="project-tech">Gen3, Amazon EKS, Helm, PostgreSQL (RDS), OpenSearch, Spark, Python, Slurm</p>
+                <p class="project-description">A Gen3 data commons for political social media research, building on
+                    a prototype validated with Twitter and Stack Exchange datasets. I designed data dictionaries,
+                    deployed Gen3 microservices on EKS, and developed Python pipelines for collecting and processing
+                    social media data on HPC. I'm extending the platform to integrate Truth Social, Bluesky and Reddit,
+                    with ETL into PostgreSQL and Spark-based indexing into OpenSearch for the exploration portal.
+                    I also developed a YouTube data collection pilot.</p>
             </div>
             <div class="project project-wide">
                 <a href="https://github.com/ICPSR/SOMAR-VDE-Templates" target="_blank">
@@ -191,12 +196,13 @@
                     <a href="https://github.com/ICPSR/SOMAR-VDE-Templates" target="_blank">SOMAR Virtual Data Enclave
                         Templates <i class="fa-brands fa-github"></i></a>
                 </p>
-                <p class="project-tech">AWS CloudFormation, VPC, Site-to-Site VPN, EC2, KMS, S3, Squid Proxy,
+                <p class="project-tech">AWS CloudFormation, VPC, AWS Client VPN, EC2 Image Builder, KMS, S3, Docker, Squid Proxy,
                     PowerShell</p>
                 <p class="project-description">Open-source templates and guides for replicating ICPSR's SOMAR
-                    Virtual Data Enclave on AWS: a VPN-only bastion and compute node in private subnets, KMS-encrypted
-                    storage, S3 gateway endpoints for data in and out, VPC flow logs, and a Squid proxy that limits
-                    outbound traffic to an allowlist.</p>
+                    Virtual Data Enclave on AWS. The architecture uses AWS Client VPN, a Windows bastion
+                    and a Linux compute node in a private network, KMS-encrypted storage, VPC and S3 endpoints
+                    for controlled data access, VPC flow logs, and a Squid proxy that limits outbound traffic to an allowlist.
+                    EC2 Image Builder automates Linux and Windows image creation for consistent deployments.</p>
             </div>
         </div>
 
@@ -243,9 +249,9 @@
                     Builder, CloudWatch, RDS, OpenSearch), Terraform, Kubernetes, Helm, Docker, HPC, Slurm</p>
             </div>
             <div class="skill-group">
-                <p class="skill-group-title">Programming &amp; DevOps</p>
-                <p class="skill-list">Python, Bash, SQL, Linux, Git, GitHub Actions, CI/CD, REST APIs, Spark,
-                    kubectl, K9s</p>
+                <p class="skill-group-title">Data Engineering &amp; DevOps</p>
+                <p class="skill-list">Python, Bash, SQL, ETL pipelines, Gen3, PostgreSQL, OpenSearch, Apache Spark,
+                    Linux, Git, GitHub Actions, CI/CD, REST APIs, kubectl, K9s</p>
             </div>
         </div>
     </section>
